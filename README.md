@@ -37,22 +37,22 @@ Total: **31,050** lines of code across **175** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,457 · **Forks**: 2,039 · **Open issues**: 50 · **Contributors**: 16
+- **Stars**: 13,463 · **Forks**: 2,041 · **Open issues**: 50 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 18 · **Open PRs**: 19 · **Closed issues**: 15 · **Open issues**: 35 · **Commits**: 444
+- **Releases**: 2 · **Merged PRs**: 18 · **Open PRs**: 20 · **Closed issues**: 15 · **Open issues**: 35 · **Commits**: 444
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 4 | 2 | 3 | 0 | 45 |
-| last60d | 2026-10-17 | 1 | 4 | 4 | 3 | 1 | 45 |
-| 90d | 2026-09-17 | 1 | 4 | 4 | 3 | 4 | 46 |
-| last180d | 2026-06-19 | 2 | 5 | 9 | 3 | 12 | 81 |
-| 360d | 2025-12-21 | 2 | 16 | 15 | 10 | 21 | 100 |
-| last720d | 2024-12-26 | 2 | 18 | 19 | 15 | 35 | 444 |
+| 30d | 2026-11-17 | 1 | 4 | 3 | 3 | 0 | 45 |
+| last60d | 2026-10-18 | 1 | 4 | 5 | 3 | 1 | 45 |
+| 90d | 2026-09-18 | 1 | 4 | 5 | 3 | 4 | 46 |
+| last180d | 2026-06-20 | 2 | 5 | 9 | 3 | 12 | 81 |
+| 360d | 2025-12-22 | 2 | 16 | 16 | 10 | 21 | 100 |
+| last720d | 2024-12-27 | 2 | 18 | 20 | 15 | 35 | 444 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ViMax lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:28:03Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:28:14Z._
