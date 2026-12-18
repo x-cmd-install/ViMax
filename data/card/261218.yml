@@ -1,0 +1,160 @@
+about:
+  description: "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)\""
+  license: MIT
+  homepage: https://arxiv.org/abs/2606.07649
+  head: 1a03a6e
+  archived: false
+  latestVersion: "v1.4.0"
+  latestRelease: "v1.4.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-18T05:40:33Z
+timeline:
+  created: 2025-03-30
+  lastCommit: 2026-12-17
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
+popularity:
+  star: 13472
+  watcher: 81
+  fork: 2046
+  release: 3
+  contributor: 16
+  pullRequest: 46
+  issue: 51
+language:
+  Python: 876714
+  TypeScript: 163331
+  JavaScript: 91910
+  CSS: 73182
+  Shell: 3289
+  HTML: 415
+totalBytes: 1208841
+recent:
+  last30d:
+    since: 2026-11-18
+    release: 2
+    mergedPR: 4
+    openPR: 5
+    closedIssue: 3
+    openIssue: 1
+    commit: 48
+  last60d:
+    since: 2026-10-19
+    release: 2
+    mergedPR: 4
+    openPR: 6
+    closedIssue: 3
+    openIssue: 2
+    commit: 48
+  last90d:
+    since: 2026-09-19
+    release: 2
+    mergedPR: 4
+    openPR: 7
+    closedIssue: 3
+    openIssue: 5
+    commit: 49
+  last180d:
+    since: 2026-06-21
+    release: 3
+    mergedPR: 5
+    openPR: 11
+    closedIssue: 3
+    openIssue: 13
+    commit: 84
+  last360d:
+    since: 2025-12-23
+    release: 3
+    mergedPR: 16
+    openPR: 18
+    closedIssue: 10
+    openIssue: 21
+    commit: 103
+  last720d:
+    since: 2024-12-28
+    release: 3
+    mergedPR: 18
+    openPR: 22
+    closedIssue: 15
+    openIssue: 36
+    commit: 447
+total:
+  release: 3
+  mergedPR: 18
+  openPR: 22
+  closedIssue: 15
+  openIssue: 36
+  commit: 447
+---
+path: /home/runner/.x-repo/github.com/HKUDS/ViMax
+collectedAt: 2026-12-18T05:40:40Z
+loc:
+  Python:
+    code: 14919
+    comments: 333
+    blanks: 2481
+    files: 115
+  Json:
+    code: 10284
+    comments: 0
+    blanks: 0
+    files: 45
+  Css:
+    code: 2873
+    comments: 2
+    blanks: 458
+    files: 1
+  Tsx:
+    code: 2147
+    comments: 8
+    blanks: 139
+    files: 9
+  JavaScript:
+    code: 1696
+    comments: 15
+    blanks: 101
+    files: 10
+  TypeScript:
+    code: 1162
+    comments: 0
+    blanks: 146
+    files: 24
+  Svg:
+    code: 167
+    comments: 9
+    blanks: 14
+    files: 5
+  Bash:
+    code: 114
+    comments: 1
+    blanks: 5
+    files: 1
+  Yaml:
+    code: 111
+    comments: 36
+    blanks: 27
+    files: 5
+  Toml:
+    code: 87
+    comments: 0
+    blanks: 14
+    files: 1
+  Html:
+    code: 14
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 520
+    blanks: 220
+    files: 13
+total:
+  code: 33649
+  comments: 930
+  blanks: 3611
+  files: 230
+---
+
+---
