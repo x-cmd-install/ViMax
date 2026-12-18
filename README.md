@@ -14,15 +14,15 @@ x install ViMax
 
 ## Code insight
 
-Total: **31,050** lines of code across **175** files in the top 5 languages.
+Total: **33,574** lines of code across **180** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 14,428 | 327 | 2,412 | 112 |
-| Json | 8,701 | 0 | 0 | 45 |
-| Css | 2,855 | 2 | 457 | 1 |
-| Tsx | 2,087 | 6 | 137 | 9 |
-| JavaScript | 1,343 | 8 | 91 | 8 |
+| Python | 14,919 | 333 | 2,481 | 115 |
+| Json | 10,284 | 0 | 0 | 45 |
+| Css | 2,873 | 2 | 458 | 1 |
+| Tsx | 2,147 | 8 | 139 | 9 |
+| JavaScript | 1,696 | 15 | 101 | 10 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **31,050** lines of code across **175** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.0` (2026-12-11)
-- **Last commit**: 2026-12-16
+- **Latest**: `v1.4.0` (2026-12-17)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 13,463 · **Forks**: 2,041 · **Open issues**: 50 · **Contributors**: 16
+- **Stars**: 13,472 · **Forks**: 2,046 · **Open issues**: 51 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 18 · **Open PRs**: 20 · **Closed issues**: 15 · **Open issues**: 35 · **Commits**: 444
+- **Releases**: 3 · **Merged PRs**: 18 · **Open PRs**: 22 · **Closed issues**: 15 · **Open issues**: 36 · **Commits**: 447
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 4 | 3 | 3 | 0 | 45 |
-| last60d | 2026-10-18 | 1 | 4 | 5 | 3 | 1 | 45 |
-| 90d | 2026-09-18 | 1 | 4 | 5 | 3 | 4 | 46 |
-| last180d | 2026-06-20 | 2 | 5 | 9 | 3 | 12 | 81 |
-| 360d | 2025-12-22 | 2 | 16 | 16 | 10 | 21 | 100 |
-| last720d | 2024-12-27 | 2 | 18 | 20 | 15 | 35 | 444 |
+| 30d | 2026-11-18 | 2 | 4 | 5 | 3 | 1 | 48 |
+| last60d | 2026-10-19 | 2 | 4 | 6 | 3 | 2 | 48 |
+| 90d | 2026-09-19 | 2 | 4 | 7 | 3 | 5 | 49 |
+| last180d | 2026-06-21 | 3 | 5 | 11 | 3 | 13 | 84 |
+| 360d | 2025-12-23 | 3 | 16 | 18 | 10 | 21 | 103 |
+| last720d | 2024-12-28 | 3 | 18 | 22 | 15 | 36 | 447 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ViMax lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:28:14Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:40:49Z._
