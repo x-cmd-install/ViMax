@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/HKUDS/ViMax/releases/486149979",
-  "assets_url": "https://api.github.com/repos/HKUDS/ViMax/releases/486149979/assets",
-  "upload_url": "https://uploads.github.com/repos/HKUDS/ViMax/releases/486149979/assets{?name,label}",
-  "html_url": "https://github.com/HKUDS/ViMax/releases/tag/v1.4.0",
-  "id": 486149979,
+  "url": "https://api.github.com/repos/HKUDS/ViMax/releases/488118123",
+  "assets_url": "https://api.github.com/repos/HKUDS/ViMax/releases/488118123/assets",
+  "upload_url": "https://uploads.github.com/repos/HKUDS/ViMax/releases/488118123/assets{?name,label}",
+  "html_url": "https://github.com/HKUDS/ViMax/releases/tag/v1.4.1",
+  "id": 488118123,
   "author": {
     "login": "xvrrr",
     "id": 83233211,
@@ -25,20 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOORH-o84c-g9b",
-  "tag_name": "v1.4.0",
+  "node_id": "RE_kwDOORH-o84dGBdr",
+  "tag_name": "v1.4.1",
   "target_commitish": "main",
-  "name": "ViMax 1.4.0: Code to Video",
+  "name": "ViMax 1.4.1: Consistent Aspect Ratios in Code to Video",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-17T09:53:10Z",
-  "updated_at": "2026-12-17T09:55:09Z",
-  "published_at": "2026-12-17T09:55:09Z",
+  "created_at": "2026-12-18T15:44:20Z",
+  "updated_at": "2026-12-18T15:47:16Z",
+  "published_at": "2026-12-18T15:47:16Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/HKUDS/ViMax/tarball/v1.4.0",
-  "zipball_url": "https://api.github.com/repos/HKUDS/ViMax/zipball/v1.4.0",
-  "body": "## Code to Video\r\n\r\nViMax can now render a film shot by shot without a video generation model. In the Web UI, select **Code to Video** to work with Pi. **Chat to Video** remains the default.\r\n\r\n- Start with a ViMax plan or let Pi write its own script and storyboard. Revise the plan, add shots, or cut them before rendering.\r\n- Combine uploaded images, model-generated references, SVG artwork, and procedural animation. Pi writes code to render each shot locally and assemble the final cut.\r\n- Review the screenplay, character references, shot previews, and finished film in **Artifacts**. Lightweight thumbnails reduce traffic when browsing remote projects.\r\n\r\nLocal rendering requires Linux with Bubblewrap, util-linux, and FFmpeg. Code to Video requires Node.js 22.19 or newer and a chat model with tool support. See the [setup guide](https://github.com/HKUDS/ViMax/blob/v1.4.0/web/README.md#code-to-video) for details.\r\n\r\n## Other fixes\r\n\r\n- Preserve quoted text when repairing JSON responses (#98).\r\n- Keep interrupted downloads out of completed shot files (#99).\r\n- Prevent camera dependency deadlocks and validate cached camera plans when resuming projects (#100).\r\n- Fix runtime and configuration paths when launching the Web UI from the Python package.\r\n\r\n## Upgrade\r\n\r\nFor an existing uv installation, run these commands from your ViMax project:\r\n\r\n```bash\r\nuv tool upgrade vimax\r\nvimax ui-install web\r\nvimax web\r\n```\r\n\r\n[PyPI](https://pypi.org/project/vimax/1.4.0/) · [Full changelog](https://github.com/HKUDS/ViMax/compare/v1.3.0...v1.4.0)"
+  "tarball_url": "https://api.github.com/repos/HKUDS/ViMax/tarball/v1.4.1",
+  "zipball_url": "https://api.github.com/repos/HKUDS/ViMax/zipball/v1.4.1",
+  "body": "**Code to Video** now locks the project aspect ratio after the first image or clip is rendered. You can still change it while drafting the script or uploading references.\r\n\r\n- The Web UI and Python runtime now recognize the same image and video formats, even when the artifact list is truncated.\r\n- The composer restores the saved aspect ratio when a render finishes or a stopped turn leaves an unsaved selection.\r\n- Hidden thumbnails, scratch files, and symbolic links no longer lock the project.\r\n\r\nThanks to @remote-controlled-man for [#104](https://github.com/HKUDS/ViMax/pull/104).\r\n\r\n### Upgrade\r\n\r\n```bash\r\nuv tool upgrade vimax\r\nvimax ui-install web\r\nvimax web\r\n```\r\n\r\n[PyPI](https://pypi.org/project/vimax/1.4.1/) · [Full changelog](https://github.com/HKUDS/ViMax/compare/v1.4.0...v1.4.1)",
+  "mentions_count": 1
 }
