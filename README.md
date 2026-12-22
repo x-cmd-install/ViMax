@@ -14,11 +14,11 @@ x install ViMax
 
 ## Code insight
 
-Total: **33,671** lines of code across **180** files in the top 5 languages.
+Total: **33,755** lines of code across **180** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 14,969 | 333 | 2,490 | 115 |
+| Python | 15,053 | 336 | 2,498 | 115 |
 | Json | 10,289 | 0 | 0 | 45 |
 | Css | 2,873 | 2 | 458 | 1 |
 | Tsx | 2,152 | 9 | 140 | 9 |
@@ -33,26 +33,26 @@ Total: **33,671** lines of code across **180** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.4.1` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
-- **Stars**: 13,523 · **Forks**: 2,057 · **Open issues**: 51 · **Contributors**: 16
+- **Stars**: 13,535 · **Forks**: 2,066 · **Open issues**: 51 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 19 · **Open PRs**: 24 · **Closed issues**: 15 · **Open issues**: 36 · **Commits**: 453
+- **Releases**: 4 · **Merged PRs**: 20 · **Open PRs**: 24 · **Closed issues**: 15 · **Open issues**: 36 · **Commits**: 455
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 5 | 7 | 3 | 1 | 53 |
-| last60d | 2026-10-22 | 3 | 5 | 8 | 3 | 1 | 53 |
-| 90d | 2026-09-22 | 3 | 5 | 9 | 3 | 3 | 54 |
-| last180d | 2026-06-24 | 4 | 6 | 13 | 3 | 13 | 87 |
-| 360d | 2025-12-26 | 4 | 17 | 20 | 10 | 21 | 108 |
-| last720d | 2024-12-31 | 4 | 19 | 24 | 15 | 36 | 453 |
+| 30d | 2026-11-22 | 3 | 6 | 7 | 3 | 1 | 54 |
+| last60d | 2026-10-23 | 3 | 6 | 7 | 3 | 1 | 54 |
+| 90d | 2026-09-23 | 3 | 6 | 9 | 3 | 3 | 55 |
+| last180d | 2026-06-25 | 4 | 7 | 13 | 3 | 13 | 88 |
+| 360d | 2025-12-27 | 4 | 18 | 20 | 10 | 21 | 109 |
+| last720d | 2025-01-01 | 4 | 20 | 24 | 15 | 36 | 455 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ViMax lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:17:02Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:04:22Z._
