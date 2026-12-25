@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/HKUDS/ViMax/releases/488118123",
-  "assets_url": "https://api.github.com/repos/HKUDS/ViMax/releases/488118123/assets",
-  "upload_url": "https://uploads.github.com/repos/HKUDS/ViMax/releases/488118123/assets{?name,label}",
-  "html_url": "https://github.com/HKUDS/ViMax/releases/tag/v1.4.1",
-  "id": 488118123,
+  "url": "https://api.github.com/repos/HKUDS/ViMax/releases/495839471",
+  "assets_url": "https://api.github.com/repos/HKUDS/ViMax/releases/495839471/assets",
+  "upload_url": "https://uploads.github.com/repos/HKUDS/ViMax/releases/495839471/assets{?name,label}",
+  "html_url": "https://github.com/HKUDS/ViMax/releases/tag/v1.5.0",
+  "id": 495839471,
   "author": {
     "login": "xvrrr",
     "id": 83233211,
@@ -25,21 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOORH-o84dGBdr",
-  "tag_name": "v1.4.1",
+  "node_id": "RE_kwDOORH-o84djejv",
+  "tag_name": "v1.5.0",
   "target_commitish": "main",
-  "name": "ViMax 1.4.1: Consistent Aspect Ratios in Code to Video",
+  "name": "ViMax 1.5.0: Adaptive Mode",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-18T15:44:20Z",
-  "updated_at": "2026-12-18T15:47:16Z",
-  "published_at": "2026-12-18T15:47:16Z",
+  "created_at": "2026-12-24T08:38:25Z",
+  "updated_at": "2026-12-24T08:40:17Z",
+  "published_at": "2026-12-24T08:40:17Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/HKUDS/ViMax/tarball/v1.4.1",
-  "zipball_url": "https://api.github.com/repos/HKUDS/ViMax/zipball/v1.4.1",
-  "body": "**Code to Video** now locks the project aspect ratio after the first image or clip is rendered. You can still change it while drafting the script or uploading references.\r\n\r\n- The Web UI and Python runtime now recognize the same image and video formats, even when the artifact list is truncated.\r\n- The composer restores the saved aspect ratio when a render finishes or a stopped turn leaves an unsaved selection.\r\n- Hidden thumbnails, scratch files, and symbolic links no longer lock the project.\r\n\r\nThanks to @remote-controlled-man for [#104](https://github.com/HKUDS/ViMax/pull/104).\r\n\r\n### Upgrade\r\n\r\n```bash\r\nuv tool upgrade vimax\r\nvimax ui-install web\r\nvimax web\r\n```\r\n\r\n[PyPI](https://pypi.org/project/vimax/1.4.1/) · [Full changelog](https://github.com/HKUDS/ViMax/compare/v1.4.0...v1.4.1)",
-  "mentions_count": 1
+  "tarball_url": "https://api.github.com/repos/HKUDS/ViMax/tarball/v1.5.0",
+  "zipball_url": "https://api.github.com/repos/HKUDS/ViMax/zipball/v1.5.0",
+  "body": "**[Adaptive Mode](https://github.com/HKUDS/ViMax/blob/v1.5.0/web/README.md#adaptive-mode)** is now the default for new Web UI projects. For each shot, Pi can reuse footage, render with code, generate images or video, or combine these approaches. Chat to Video and Code to Video remain available.\r\n\r\n- Tag assets with `@` and specify what to preserve, such as a character’s appearance, a location, or camera movement. Seedream 5.5 is available through OpenRouter.\r\n- Generate consecutive shots in one take on supported models. Review the original in Storyboard and confirm the cut points before selecting clips.\r\n- Compare versions, lock shots, and reassemble the film without regenerating the entire scene.\r\n- Set per-turn limits for image and video generation. Both default to zero. Chat, planning, and visual inspection may still incur charges.\r\n\r\nAdaptive Mode requires Node.js 22.19+ and a Linux sandbox for rendering and final assembly. [Setup guide](https://github.com/HKUDS/ViMax/blob/v1.5.0/web/README.md#adaptive-mode)\r\n\r\n**Full changelog**: https://github.com/HKUDS/ViMax/compare/v1.4.1...v1.5.0"
 }
