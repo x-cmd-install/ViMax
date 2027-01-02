@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.5.0"
   latestRelease: "v1.5.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:20:39Z
+  collectedAt: 2027-01-02T06:52:29Z
 timeline:
   created: 2025-03-30
   lastCommit: 2026-12-31
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-24
   lastPrerelease: 
 popularity:
-  star: 13837
+  star: 13846
   watcher: 83
-  fork: 2104
+  fork: 2107
   release: 5
   contributor: 20
-  pullRequest: 62
+  pullRequest: 63
   issue: 57
 language:
   Python: 1036443
@@ -32,63 +32,63 @@ language:
 totalBytes: 1437791
 recent:
   last30d:
-    since: 2026-12-02
-    release: 4
-    mergedPR: 16
-    openPR: 8
-    closedIssue: 7
-    openIssue: 3
-    commit: 69
-  last60d:
-    since: 2026-11-02
+    since: 2026-12-03
     release: 4
     mergedPR: 16
     openPR: 9
     closedIssue: 7
     openIssue: 3
-    commit: 72
-  last90d:
-    since: 2026-10-03
+    commit: 69
+  last60d:
+    since: 2026-11-03
     release: 4
     mergedPR: 16
-    openPR: 11
+    openPR: 10
     closedIssue: 7
-    openIssue: 5
+    openIssue: 3
+    commit: 72
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 16
+    openPR: 12
+    closedIssue: 7
+    openIssue: 4
     commit: 72
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 5
     mergedPR: 17
-    openPR: 15
+    openPR: 16
     closedIssue: 7
     openIssue: 13
     commit: 103
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 5
     mergedPR: 28
-    openPR: 21
+    openPR: 22
     closedIssue: 14
     openIssue: 22
     commit: 127
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 5
     mergedPR: 30
-    openPR: 26
+    openPR: 27
     closedIssue: 19
     openIssue: 38
     commit: 483
 total:
   release: 5
   mergedPR: 30
-  openPR: 26
+  openPR: 27
   closedIssue: 19
   openIssue: 38
   commit: 483
 ---
 path: /home/runner/.x-repo/github.com/HKUDS/ViMax
-collectedAt: 2027-01-01T07:20:47Z
+collectedAt: 2027-01-02T06:52:36Z
 loc:
   Python:
     code: 17725
